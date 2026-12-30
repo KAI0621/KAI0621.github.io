@@ -20,8 +20,22 @@
 
 .author__bio,
 .member-affil {
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
   word-wrap: break-word;
+}
+
+.sidebar {
+  overflow-x: hidden;
+  padding-right: 0.5rem;
+}
+
+.author__avatar img {
+  max-width: 155px;
+}
+
+.author__urls li {
+  white-space: normal;
+  margin-bottom: 0.35rem;
 }
 
 /* News list on Homepage */
