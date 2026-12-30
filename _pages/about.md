@@ -75,7 +75,7 @@ My current research primarily focuses on:
   <p><strong>Affiliation:</strong> College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University</p>
   <p><strong>Address:</strong> 26 Xingcheng E Road, Hanjiang District, Yangzhou, Jiangsu 225009, China</p>
   <p><strong>Email:</strong> <a href="mailto:jin.kai@yzu.edu.cn">jin.kai@yzu.edu.cn</a></p>
-  <p><strong>Links:</strong> <a href="https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm" target="_blank" rel="noopener">YZU Official Homepage</a> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp; <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID</a></p>
+  <p><strong>Links:</strong> <a href="https://teacher.yzu.edu.cn/kaijin/zh_CN/index.htm" target="_blank" rel="noopener">YZU Official Homepage</a> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp; <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID</a></p>
 </div>
 </div>
 

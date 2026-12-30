@@ -28,7 +28,7 @@ author:
   bio              : "Associate Professor at Yangzhou University. Research on avian sex determination, germline stem cells, and genome editing."
   location         : "Yangzhou, Jiangsu, China"
   employer         : "Yangzhou University"
-  uri              : "https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm"
+  uri              : "https://teacher.yzu.edu.cn/kaijin/zh_CN/index.htm"
   email            : "jin.kai@yzu.edu.cn"
 
   # Academic websites
@@ -150,7 +150,7 @@ social:
   type                   : Person
   name                   : "Kai Jin"
   links:
-    - "https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm"
+    - "https://teacher.yzu.edu.cn/kaijin/zh_CN/index.htm"
     - "https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en"
     - "https://orcid.org/0000-0003-2489-2173"
     - "https://github.com/KAI0621"
