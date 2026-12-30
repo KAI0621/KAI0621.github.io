@@ -1,0 +1,16 @@
+# Main navigation links shown in the website header.
+main:
+  - title: "Homepage"
+    url: /
+
+  - title: "Research"
+    url: /research/
+
+  - title: "Members"
+    url: /members/
+
+  - title: "Gallery"
+    url: /gallery/
+
+  - title: "Conference"
+    url: /conference/

@@ -1,0 +1,470 @@
+/* ==========================================================================
+   CUSTOM ACADEMIC PAGES STYLES (Kai Jin)
+   Theme-aware styles using AcademicPages CSS custom properties.
+   ========================================================================== */
+
+/* Disable delayed intro fade-in so pages render immediately without blank flash */
+#main,
+.page,
+.page__inner-wrap,
+.page__footer,
+.masthead,
+.sidebar {
+  animation: none !important;
+  -webkit-animation: none !important;
+}
+
+#main {
+  padding-bottom: 2.5rem;
+}
+
+/* News list on Homepage */
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.75rem 0 1.5rem 0;
+}
+
+.news-list li {
+  display: flex;
+  gap: 0.9rem;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  border-bottom: 1px dashed var(--global-border-color);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+.news-date {
+  flex: 0 0 5.4rem;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--global-base-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.welcome-note {
+  color: #3a85be;
+  font-weight: 600;
+}
+
+/* Research pillar list */
+.pillar-list {
+  margin: 0.75rem 0 1.25rem 0;
+  padding-left: 1.3rem;
+}
+
+.pillar-list li {
+  margin-bottom: 0.45rem;
+  line-height: 1.6;
+}
+
+/* Contact box on Homepage */
+.contact-box {
+  border: 1px solid var(--global-border-color);
+  border-left: 4px solid var(--global-base-color);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0 1.5rem 0;
+  background-color: var(--global-code-background-color);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.contact-box p {
+  margin: 0.2rem 0;
+}
+
+/* Section spacing & headings */
+.acad-section {
+  margin: 2rem 0 2.2rem 0;
+}
+
+.acad-section > h2 {
+  margin-top: 0;
+  border-bottom: 2px solid var(--global-border-color);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Research project cards */
+.project-card {
+  border: 1px solid var(--global-border-color);
+  border-left: 3px solid var(--global-base-color);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  background-color: var(--global-bg-color);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transform: translateY(-1px);
+}
+
+.project-title {
+  font-weight: 700;
+  font-size: 1.02rem;
+  margin-bottom: 0.2rem;
+  color: var(--global-text-color);
+}
+
+.project-meta {
+  font-size: 0.88rem;
+  color: var(--global-text-color-light);
+  font-style: italic;
+  margin-bottom: 0.55rem;
+}
+
+.project-card ul {
+  margin: 0.3rem 0 0 0;
+  padding-left: 1.25rem;
+}
+
+.project-card li {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  margin-bottom: 0.25rem;
+}
+
+/* Publication list */
+.pub-legend {
+  font-size: 0.88rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 1rem;
+}
+
+.pub-year {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--global-base-color);
+  margin: 1.4rem 0 0.5rem 0;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.pub-item {
+  padding: 0.65rem 0;
+  border-bottom: 1px dashed var(--global-border-color);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.pub-item:last-child {
+  border-bottom: none;
+}
+
+.pub-title {
+  font-weight: 600;
+  color: var(--global-text-color);
+}
+
+.pub-authors {
+  font-size: 0.9rem;
+  margin-top: 0.12rem;
+}
+
+.pub-journal {
+  font-size: 0.89rem;
+  margin-top: 0.15rem;
+  color: var(--global-text-color-light);
+}
+
+.pub-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.08rem 0.45rem;
+  margin-left: 0.35rem;
+  border-radius: 3px;
+  border: 1px solid var(--global-base-color);
+  color: var(--global-base-color);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.pub-doi-link {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.04rem 0.4rem;
+  margin-left: 0.35rem;
+  border-radius: 3px;
+  border: 1px solid var(--global-border-color);
+  text-decoration: none !important;
+  vertical-align: middle;
+}
+
+.pub-doi-link:hover {
+  border-color: var(--global-base-color);
+  background-color: var(--global-thead-color);
+}
+
+/* Skills table */
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.skills-table th,
+.skills-table td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--global-border-color);
+  vertical-align: top;
+  text-align: left;
+}
+
+.skills-table th {
+  width: 10.5rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  background-color: var(--global-code-background-color);
+}
+
+/* Grants & Awards compact list */
+.compact-list {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.compact-list li {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  margin-bottom: 0.4rem;
+}
+
+/* Member Cards (adapted from classic AcademicPages layout) */
+.member-section {
+  margin: 2rem 0 2.4rem 0;
+}
+
+.member-section > h2 {
+  margin-top: 0;
+  border-bottom: 2px solid var(--global-border-color);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.3rem;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.member-card {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  padding: 1.25rem;
+  border: 1px solid var(--global-border-color);
+  border-radius: 10px;
+  background-color: var(--global-code-background-color);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.member-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.pi-card {
+  grid-column: 1 / -1;
+}
+
+.pi-photo img {
+  width: 132px;
+  height: 132px;
+  max-width: none;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 10px;
+  border: 1px solid var(--global-border-color);
+  display: block;
+}
+
+.member-photo img {
+  width: 96px;
+  height: 112px;
+  max-width: none;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 8px;
+  border: 1px solid var(--global-border-color);
+  display: block;
+}
+
+.member-info {
+  font-size: 0.94rem;
+  line-height: 1.58;
+}
+
+.member-name {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--global-text-color);
+}
+
+.member-role {
+  font-weight: 600;
+  color: var(--global-base-color);
+  margin: 0.15rem 0 0.35rem 0;
+}
+
+.member-affil {
+  color: var(--global-text-color);
+  font-size: 0.92rem;
+}
+
+.member-meta-links {
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
+}
+
+.member-empty {
+  border: 1px dashed var(--global-dark-border-color);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-size: 0.94rem;
+  color: var(--global-text-color-light);
+  background-color: var(--global-bg-color);
+}
+
+/* Gallery */
+.image-gallery {
+  margin: 1.5rem 0;
+}
+
+.image-row {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.image-row img {
+  max-width: 48%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease;
+  object-fit: cover;
+}
+
+.image-row img:hover {
+  transform: scale(1.02);
+}
+
+.gallery-placeholder {
+  border: 1px dashed var(--global-dark-border-color);
+  border-radius: 10px;
+  padding: 2.2rem 1.5rem;
+  text-align: center;
+  background-color: var(--global-code-background-color);
+  margin: 1.25rem 0 1.75rem 0;
+}
+
+.gallery-placeholder-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  margin-bottom: 0.4rem;
+}
+
+.gallery-placeholder p {
+  font-size: 0.93rem;
+  color: var(--global-text-color-light);
+  max-width: 34rem;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Conference entries */
+.conf-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.5rem 0 1.5rem 0;
+}
+
+.conf-item {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.65rem 0.9rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid var(--global-border-color);
+  border-left: 3px solid var(--global-base-color);
+  border-radius: 6px;
+  background-color: var(--global-bg-color);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.conf-year {
+  flex: 0 0 3.2rem;
+  font-weight: 700;
+  color: var(--global-base-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.conf-body {
+  flex: 1;
+}
+
+.conf-title {
+  font-weight: 600;
+  color: var(--global-text-color);
+}
+
+.conf-venue {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+.last-updated {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin-top: 2rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--global-border-color);
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .pi-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .news-list li,
+  .conf-item {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .news-date,
+  .conf-year {
+    flex: none;
+  }
+
+  .image-row img {
+    max-width: 100%;
+  }
+
+  .skills-table th,
+  .skills-table td {
+    display: block;
+    width: 100%;
+  }
+}
