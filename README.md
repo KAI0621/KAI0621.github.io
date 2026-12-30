@@ -1,6 +1,6 @@
 # Kai Jin — Personal Academic Website
 
-Personal academic homepage for **Dr. Kai Jin**, Associate Professor at the College of Animal Science and Technology, Yangzhou University.
+Personal academic homepage for **Dr. Kai Jin**, Associate Professor at the College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural & Agri-Product Safety), Yangzhou University.
 
 Live site: [https://kai0621.github.io/](https://kai0621.github.io/)
 

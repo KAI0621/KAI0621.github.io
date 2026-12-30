@@ -18,6 +18,12 @@
   padding-bottom: 2.5rem;
 }
 
+.author__bio,
+.member-affil {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
 /* News list on Homepage */
 .news-list {
   list-style: none;

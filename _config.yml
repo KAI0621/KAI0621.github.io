@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Kai Jin"
 title_separator          : "-"
 name                     : &name "Kai Jin"
-description              : &description "Dr. Kai Jin, Associate Professor at the College of Animal Science and Technology, Yangzhou University. Research on avian sex determination, germline stem cells, and genome editing."
+description              : &description "Dr. Kai Jin, Associate Professor at the College of Animal Science and Technology / Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural & Agri-Product Safety), Yangzhou University."
 url                      : https://kai0621.github.io # The base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "KAI0621/KAI0621.github.io"
@@ -25,16 +25,16 @@ author:
   avatar           : "kai-jin.jpg"
   name             : "Kai Jin, Ph.D."
   pronouns         : # example: "he/him"  
-  bio              : "Associate Professor, College of Animal Science and Technology, Yangzhou University. Focused on avian sex determination, germline stem cells, and genome editing."
+  bio              : "Associate Professor, College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural & Agri-Product Safety), Yangzhou University. Focused on avian sex determination, germline stem cells, and genome editing."
   location         : "Yangzhou, Jiangsu, China"
   employer         : "Yangzhou University"
-  uri              : # URL
+  uri              : "https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm"
   email            : "jin.kai@yzu.edu.cn"
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # URL
+  googlescholar    : "https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0003-2489-2173"
@@ -150,6 +150,8 @@ social:
   type                   : Person
   name                   : "Kai Jin"
   links:
+    - "https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm"
+    - "https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en"
     - "https://orcid.org/0000-0003-2489-2173"
     - "https://github.com/KAI0621"
 

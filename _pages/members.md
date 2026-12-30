@@ -16,13 +16,15 @@ author_profile: true
         <div class="member-name">Kai Jin, Ph.D.</div>
         <div class="member-role">Associate Professor</div>
         <div class="member-affil">
-          College of Animal Science and Technology<br>
+          College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety)<br>
           Yangzhou University<br>
           26 Xingcheng E Road, Hanjiang District, Yangzhou, Jiangsu 225009, China
         </div>
         <div class="member-meta-links">
           Email: <a href="mailto:jin.kai@yzu.edu.cn">jin.kai@yzu.edu.cn</a> &nbsp;|&nbsp;
-          ORCID: <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">0000-0003-2489-2173</a>
+          <a href="https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm" target="_blank" rel="noopener">YZU Homepage</a> &nbsp;|&nbsp;
+          <a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp;
+          <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID</a>
         </div>
       </div>
     </div>
@@ -32,8 +34,8 @@ author_profile: true
 <div class="acad-section">
   <h2>Academic Experience</h2>
   <ul class="compact-list">
-    <li><strong>Associate Professor</strong>, College of Animal Science and Technology, Yangzhou University, China (<em>Jul 2025 – Present</em>)</li>
-    <li><strong>Lecturer</strong>, College of Animal Science and Technology, Yangzhou University, China (<em>Jul 2021 – Jul 2025</em>)</li>
+    <li><strong>Associate Professor</strong>, College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University, China (<em>Jul 2025 – Present</em>)</li>
+    <li><strong>Lecturer</strong>, College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University, China (<em>Jul 2021 – Jul 2025</em>)</li>
     <li><strong>Visiting Scholar</strong>, Stem Cell Biology and Regenerative Medicine, Integrative Anatomical Sciences, Eli and Edythe Broad CIRM Center for Regenerative Medicine and Stem Cell Research, University of Southern California, USA (<em>Jul 2024 – Aug 2024</em>)</li>
     <li><strong>Visiting Scholar</strong>, College of Pharmacy, Washington State University, USA (<em>Sep 2018 – Sep 2019</em>)</li>
   </ul>

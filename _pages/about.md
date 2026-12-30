@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to the personal academic homepage of **Dr. Kai Jin**, Associate Professor at the College of Animal Science and Technology, **Yangzhou University**, China.
+Welcome to the personal academic homepage of **Dr. Kai Jin**, Associate Professor at the College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural & Agri-Product Safety), **Yangzhou University**, China.
 
 I am a developmental and molecular biologist interested in elucidating the genetic, epigenetic, and cellular mechanisms governing **avian sex determination, germline stem cell development, and embryonic manipulation**. My work combines molecular and cellular biology, *in ovo* chicken embryo vascular microinjection, inducible CRISPR/Cas9 genome editing, and transcriptomic analysis.
 
@@ -44,7 +44,7 @@ My current research primarily focuses on:
   </li>
   <li>
     <span class="news-date">2025.07</span>
-    <span>Appointed Associate Professor at the College of Animal Science and Technology, Yangzhou University.</span>
+    <span>Appointed Associate Professor at the College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural & Agri-Product Safety), Yangzhou University.</span>
   </li>
   <li>
     <span class="news-date">2025</span>
@@ -64,7 +64,7 @@ My current research primarily focuses on:
   </li>
   <li>
     <span class="news-date">2021.07</span>
-    <span>Joined the College of Animal Science and Technology, Yangzhou University as Lecturer after earning a Ph.D. in Animal Genetics, Breeding and Reproduction.</span>
+    <span>Joined the College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural & Agri-Product Safety), Yangzhou University as Lecturer after earning a Ph.D. in Animal Genetics, Breeding and Reproduction.</span>
   </li>
 </ul>
 </div>
@@ -72,10 +72,10 @@ My current research primarily focuses on:
 <div class="acad-section">
 <h2>📍 Contact</h2>
 <div class="contact-box">
-  <p><strong>Affiliation:</strong> College of Animal Science and Technology, Yangzhou University</p>
+  <p><strong>Affiliation:</strong> College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University</p>
   <p><strong>Address:</strong> 26 Xingcheng E Road, Hanjiang District, Yangzhou, Jiangsu 225009, China</p>
   <p><strong>Email:</strong> <a href="mailto:jin.kai@yzu.edu.cn">jin.kai@yzu.edu.cn</a></p>
-  <p><strong>ORCID:</strong> <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">0000-0003-2489-2173</a></p>
+  <p><strong>Links:</strong> <a href="https://teacher.yzu.edu.cn/kaijin/zh_CN/more/483909/jsjjgd/index.htm" target="_blank" rel="noopener">YZU Official Homepage</a> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp; <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID</a></p>
 </div>
 </div>
 

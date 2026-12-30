@@ -10,7 +10,7 @@ author_profile: true
 
 <div class="project-card">
   <div class="project-title">Investigation of the Molecular Mechanism Underlying Chicken Sex Determination and Differentiation</div>
-  <div class="project-meta">Yangzhou University, Institutes of Agricultural Science and Technology Development, China | 2019 – Present</div>
+  <div class="project-meta">College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University, China | 2019 – Present</div>
   <ul>
     <li>Established a chicken sex reversal model <em>in ovo</em> and <em>in vitro</em>.</li>
     <li>Identified key genes and alternative splicing events involved in chicken embryo sex determination.</li>
@@ -20,7 +20,7 @@ author_profile: true
 
 <div class="project-card">
   <div class="project-title">Characterization of Genes and Pathways in Chicken Germline Stem Cell Formation</div>
-  <div class="project-meta">Yangzhou University, College of Animal Science and Technology, China | 2013 – Present</div>
+  <div class="project-meta">College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University, China | 2013 – Present</div>
   <ul>
     <li>Characterized key genes (<em>C1EIP</em>, <em>C2EIP</em>, <em>STRA8</em>, etc.) and signaling pathways (TGFβ, JAK/STAT, Wnt) involved in PGC and SSC formation.</li>
     <li>Uncovered the functional and mechanistic roles of these key genes through <em>in vivo</em> and <em>in vitro</em> models.</li>
@@ -30,7 +30,7 @@ author_profile: true
 
 <div class="project-card">
   <div class="project-title">Optimization of Exogenous Substance Delivery in Chicken Embryos</div>
-  <div class="project-meta">Yangzhou University, College of Animal Science and Technology, China | 2015 – Present</div>
+  <div class="project-meta">College of Animal Science and Technology/Institutes of Agricultural Science and Technology Development (Joint International Research Laboratory of Agricultural &amp; Agri-Product Safety), Yangzhou University, China | 2015 – Present</div>
   <ul>
     <li>Refined microinjection techniques for transgenic applications in chicken embryos.</li>
     <li>Established an efficient method for intravascular injection of exogenous substances in chicken embryos.</li>
@@ -58,7 +58,7 @@ author_profile: true
 
 <div class="acad-section">
 <h2>Selected Publications</h2>
-<p class="pub-legend">Complete list of peer-reviewed articles (<a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID: 0000-0003-2489-2173</a>). <strong>*</strong> Equal contribution (co-first author).</p>
+<p class="pub-legend">Complete list of peer-reviewed articles (<a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp; <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID: 0000-0003-2489-2173</a>). <strong>*</strong> Equal contribution (co-first author).</p>
 
 <div class="pub-year">2026</div>
 <ul class="pub-list">
