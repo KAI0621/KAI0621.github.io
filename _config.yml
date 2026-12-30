@@ -65,7 +65,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "kaijin0621" # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -154,6 +154,7 @@ social:
     - "https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en"
     - "https://orcid.org/0000-0003-2489-2173"
     - "https://github.com/KAI0621"
+    - "https://www.linkedin.com/in/kaijin0621/"
 
 
 # Analytics

@@ -58,10 +58,29 @@ author_profile: true
 
 <div class="acad-section">
 <h2>Selected Publications</h2>
-<p class="pub-legend">Complete list of peer-reviewed articles (<a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp; <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID: 0000-0003-2489-2173</a>). <strong>*</strong> Equal contribution (co-first author).</p>
+<p class="pub-legend">First-author, co-first-author, and corresponding-author peer-reviewed articles synced with <a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> and <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID: 0000-0003-2489-2173</a> (29 publications). <strong>*</strong> Equal contribution (co-first author).</p>
+
+<div class="pub-year">2027 (Early Online)</div>
+<ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-title">Endoplasmic reticulum stress is associated with ovarian development and maintenance of female gonadal differentiation in chicken embryos</div>
+    <div class="pub-authors"><strong>Jin K</strong>, Liu G, Cao Z, Liang Y, Zhang Q, Zhao J, Ali MA, Sun H, Zuo Q, Niu Y, Song J, Han W, Wei W, Chen G, Li B</div>
+    <div class="pub-journal"><em>Poultry Science</em>, 2027, 106(1): 108274 (Epub Dec 2026) <span class="pub-badge">First Author</span> <a class="pub-doi-link" href="https://doi.org/10.1016/j.psj.2026.108274" target="_blank" rel="noopener">DOI</a></div>
+  </li>
+</ul>
 
 <div class="pub-year">2026</div>
 <ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-title">Artificial Intelligence and Machine Learning in Cultivated-Meat Bioprocess Design and CRISPR Guide RNA Optimization</div>
+    <div class="pub-authors">Niaz MK*, Hassan I*, Mousa EF, Ebeid TA, <strong>Jin K</strong></div>
+    <div class="pub-journal"><em>Animals</em>, 2026, 16(24): 3956 <span class="pub-badge">Corresponding Author</span> <a class="pub-doi-link" href="https://doi.org/10.3390/ani16243956" target="_blank" rel="noopener">DOI</a></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title">Beyond marker expression: An ESC-informed framework for engineering and validating chicken induced pluripotent stem cells</div>
+    <div class="pub-authors">Abdullah U, Kayani US, Niaz MK, Zahoor N, Song J, Li B, <strong>Jin K</strong></div>
+    <div class="pub-journal"><em>Poultry Science</em>, 2026, 105(12): 107971 <span class="pub-badge">Corresponding Author</span> <a class="pub-doi-link" href="https://doi.org/10.1016/j.psj.2026.107971" target="_blank" rel="noopener">DOI</a></div>
+  </li>
   <li class="pub-item">
     <div class="pub-title">Host Factor <em>ANP32A</em> in Avian Influenza Virus Replication and Cross-Species Adaptation: A Narrative Review</div>
     <div class="pub-authors">Li Z, Zhao S, Cao Z, et al. (<strong>Jin K</strong>)</div>
@@ -81,6 +100,11 @@ author_profile: true
     <div class="pub-title">Transcriptomic Analysis Identifies <em>CDKN2A</em>-Associated Transcriptional Alterations in Primary Melanocytes of Lueyang Black-Boned Chicken</div>
     <div class="pub-authors">Li F, Cao Z, Zhang Q, et al. (<strong>Jin K</strong>)</div>
     <div class="pub-journal"><em>Animals</em>, 2026, 16(16): 2483 <span class="pub-badge">Corresponding Author</span> <a class="pub-doi-link" href="https://doi.org/10.3390/ani16162483" target="_blank" rel="noopener">DOI</a></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title">Biotechnological Strategies for Cultured Poultry Meat Biofabrication Through Induced Pluripotent Stem Cell Reprogramming and CRISPR-Cas9-Mediated Genome Editing</div>
+    <div class="pub-authors">Niaz MK*, Hassan I*, Abdullah U, Ali MA, Zahoor N, Mushahid M, Sun H, Li B, <strong>Jin K</strong></div>
+    <div class="pub-journal"><em>Animals</em>, 2026, 16(14): 2193 <span class="pub-badge">Corresponding Author</span> <a class="pub-doi-link" href="https://doi.org/10.3390/ani16142193" target="_blank" rel="noopener">DOI</a></div>
   </li>
 </ul>
 
@@ -130,6 +154,11 @@ author_profile: true
 <div class="pub-year">2023</div>
 <ul class="pub-list">
   <li class="pub-item">
+    <div class="pub-title">G9a inhibition promotes the formation of pacemaker-like cells by reducing the enrichment of H3K9me2 in the <em>HCN4</em> promoter region</div>
+    <div class="pub-authors">Xu P*, <strong>Jin K*</strong>, Zhou J*, Gu J, Gu X, Dong L, Sun X</div>
+    <div class="pub-journal"><em>Molecular Medicine Reports</em>, 2023, 27(2): 21 <span class="pub-badge">Co-First Author</span> <a class="pub-doi-link" href="https://doi.org/10.3892/mmr.2022.12908" target="_blank" rel="noopener">DOI</a></div>
+  </li>
+  <li class="pub-item">
     <div class="pub-title">Periosteal topology creates an osteo-friendly microenvironment for progenitor cells</div>
     <div class="pub-authors">Pan J*, Li H*, <strong>Jin K*</strong>, et al.</div>
     <div class="pub-journal"><em>Materials Today Bio</em>, 2023, 18: 100519 <span class="pub-badge">Co-First Author</span> <a class="pub-doi-link" href="https://doi.org/10.1016/j.mtbio.2022.100519" target="_blank" rel="noopener">DOI</a></div>
@@ -157,6 +186,11 @@ author_profile: true
 
 <div class="pub-year">2021</div>
 <ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-title">Identification and Generation of Transgenic Mice and Goats with <em>Capra hircus SCD1</em> Gene</div>
+    <div class="pub-authors"><strong>Jin K</strong>, Chen C, Sun X, Zhu C, et al.</div>
+    <div class="pub-journal"><em>Pakistan Journal of Zoology</em>, 2021, 53(6): 2217 <span class="pub-badge">First Author</span> <a class="pub-doi-link" href="https://doi.org/10.17582/journal.pjz/20181013161028" target="_blank" rel="noopener">DOI</a></div>
+  </li>
   <li class="pub-item">
     <div class="pub-title"><em>UBE2I</em> stimulates female gonadal differentiation in chicken (<em>Gallus gallus</em>) embryos</div>
     <div class="pub-authors"><strong>Jin K</strong>, Zhou J, Zuo Q, et al.</div>

@@ -24,7 +24,8 @@ author_profile: true
           Email: <a href="mailto:jin.kai@yzu.edu.cn">jin.kai@yzu.edu.cn</a> &nbsp;|&nbsp;
           <a href="https://teacher.yzu.edu.cn/kaijin/zh_CN/index.htm" target="_blank" rel="noopener">YZU Homepage</a> &nbsp;|&nbsp;
           <a href="https://scholar.google.com/citations?user=VdalfwcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;|&nbsp;
-          <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://orcid.org/0000-0003-2489-2173" target="_blank" rel="noopener">ORCID</a> &nbsp;|&nbsp;
+          <a href="https://www.linkedin.com/in/kaijin0621/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </div>
